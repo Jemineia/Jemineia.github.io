@@ -194,7 +194,7 @@ const contents = [
       {
         src:
 "https://pbs.twimg.com/media/GscLi6sacAAeLAn?format=webp&name=large",
-        fit: "cover",
+        fit: "background",
       }
     ],
     link: "https://page.kakao.com/home/%EC%95%84%EB%B9%A0%EA%B0%80-%ED%9E%98%EC%9D%84-%EC%88%A8%EA%B9%80/65504205/"
@@ -206,9 +206,20 @@ const contents = [
     images: [
       {
         src: "images/contents/Marian.jpg",
-        fit: "cover",
+        fit: "background"
+      }
+    ]
+  },
+  {
+    title : "단둘이는 안 돼!",
+    startDate: "2026-12-13",
+    endDate: "2026-12-13",
+    images : [
+      {
+        src : "images/contents/anyone.png",
+        fit : "background"
       }
     ],
-  link : "https://ac-o.arca.live/20261105sac/3fd069bc7ae6a0429c971740472e21b1230e9279c334634e2134285fa271aaec.jpg?expires=1794839617&key=PI7gjTYXK9OLnlhMeI6k3Q&type=orig"
+    link : "https://comic.naver.com/webtoon/list?titleId=838944"
   }
 ];
